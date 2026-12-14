@@ -28,7 +28,7 @@ jobs:
 
       - name: Build debug APK
         working-directory: TgNote
-        run: ./gradlew assembleDebug
+        run: gradle assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
